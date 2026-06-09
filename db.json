@@ -1,0 +1,49 @@
+{
+  "alunos": [
+    {
+      "id": 1,
+      "nome": "Ana Paula Silva",
+      "email": "ana.silva@email.com",
+      "matricula": "2024001",
+      "curso": "Análise e Desenvolvimento de Sistemas",
+      "dataNascimento": "2003-05-14",
+      "turno": "Manhã"
+    },
+    {
+      "id": 2,
+      "nome": "Carlos Eduardo Souza",
+      "email": "carlos.souza@email.com",
+      "matricula": "2024002",
+      "curso": "Engenharia de Software",
+      "dataNascimento": "2002-11-30",
+      "turno": "Noite"
+    },
+    {
+      "id": 3,
+      "nome": "Mariana Costa Oliveira",
+      "email": "mariana.oliveira@email.com",
+      "matricula": "2024003",
+      "curso": "Ciência da Computação",
+      "dataNascimento": "2004-02-08",
+      "turno": "Tarde"
+    },
+    {
+      "nome": "Lucas Cassiano Fonseca",
+      "email": "cassiano.lucas2803@gmail.com",
+      "matricula": "280303",
+      "curso": "Inteligência Artificial",
+      "dataNascimento": "2003-03-28",
+      "turno": "Noite",
+      "id": 4
+    },
+    {
+      "nome": "Emannuelle Oliveira Braga",
+      "email": "emannuellebraga@gmail.com",
+      "matricula": "010826",
+      "curso": "Outro",
+      "dataNascimento": "2003-03-21",
+      "turno": "Noite",
+      "id": 5
+    }
+  ]
+}

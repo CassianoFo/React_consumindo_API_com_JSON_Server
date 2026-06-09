@@ -1,0 +1,236 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  min-height: 100vh;
+}
+
+/* ────────────────────────────
+   Header
+──────────────────────────── */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  background: linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%);
+  color: white;
+  padding: 22px 32px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(26, 115, 232, 0.35);
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-icon {
+  font-size: 2.6rem;
+  line-height: 1;
+}
+
+.app-header h1 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+}
+
+.app-header p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-top: 3px;
+}
+
+.btn-novo-aluno {
+  background: white;
+  color: #1a73e8;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  white-space: nowrap;
+}
+
+.btn-novo-aluno:hover {
+  background: #e8f0fe;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.btn-novo-aluno:active {
+  transform: scale(0.97);
+}
+
+/* ────────────────────────────
+   Toast de sucesso
+──────────────────────────── */
+.toast-sucesso {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #a5d6a7;
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-weight: 500;
+  animation: slideDown 0.3s ease;
+}
+
+.toast-fechar {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: #2e7d32;
+  font-size: 1rem;
+  cursor: pointer;
+  opacity: 0.7;
+  padding: 0 4px;
+}
+
+.toast-fechar:hover {
+  opacity: 1;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ────────────────────────────
+   Seção lista
+──────────────────────────── */
+.secao-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.secao-titulo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.secao-titulo h2 {
+  font-size: 1.25rem;
+  color: #1a237e;
+  font-weight: 700;
+}
+
+.secao-titulo-acoes {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.badge-contador {
+  background: #1a73e8;
+  color: white;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.btn-adicionar-sm {
+  background: #1a73e8;
+  color: white;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-adicionar-sm:hover {
+  background: #1558b0;
+}
+
+/* ────────────────────────────
+   Erro / Loading
+──────────────────────────── */
+.alert-erro {
+  background: #fdecea;
+  color: #c62828;
+  border: 1px solid #ef9a9a;
+  padding: 14px 18px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-weight: 500;
+}
+
+.btn-retry {
+  background: #c62828;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-retry:hover {
+  background: #b71c1c;
+}
+
+.carregando {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 48px 20px;
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.spinner {
+  width: 42px;
+  height: 42px;
+  border: 4px solid #e3e3e3;
+  border-top-color: #1a73e8;
+  border-radius: 50%;
+  animation: spin 0.75s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ────────────────────────────
+   Main
+──────────────────────────── */
+.app-main {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+@media (max-width: 600px) {
+  .app-header {
+    padding: 18px 20px;
+  }
+  .app-header h1 {
+    font-size: 1.4rem;
+  }
+}
